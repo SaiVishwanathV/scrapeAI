@@ -1,0 +1,13 @@
+# generated data
+scrapeai.db
+chunks.json
+embeddings.npy
+
+# secrets and environments
+.env
+venv/
+.venv/
+
+# python
+__pycache__/
+*.pyc
